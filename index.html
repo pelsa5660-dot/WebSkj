@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Resmi Kecamatan Sokaraja</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda">
+        <img class="brand-logo" src="logo-sokaraja.png" alt="Logo Kecamatan Sokaraja"
+             onerror="this.style.display='none'">
+        <div class="brand-text">
+          <div class="brand-title">Kecamatan Sokaraja</div>
+          <div class="brand-subtitle">Kabupaten Banyumas</div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="#beranda">Beranda</a>
+        <a class="nav-link" href="#layanan">Layanan</a>
+        <a class="nav-link" href="#berita">Berita</a>
+        <a class="nav-link" href="#peta-desa">Peta Desa</a>
+        <a class="nav-link" href="#peta-kecamatan">Peta Kecamatan</a>
+        <a class="nav-link" href="#tanya-arah">Tanya Arah</a>
+        <a class="nav-link" href="#tentang-kecamatan">Tentang</a>
+        <a class="nav-link" href="#profil-pembuat">Profil</a>
+      </nav>
+
+      <button class="menu-btn" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <div class="container">
+      <div class="mobile-nav" id="mobileNav">
+        <a class="mobile-link" href="#beranda" onclick="closeMenu()">Beranda</a>
+        <a class="mobile-link" href="#layanan" onclick="closeMenu()">Layanan</a>
+        <a class="mobile-link" href="#berita" onclick="closeMenu()">Berita</a>
+        <a class="mobile-link" href="#peta-desa" onclick="closeMenu()">Peta Desa</a>
+        <a class="mobile-link" href="#peta-kecamatan" onclick="closeMenu()">Peta Kecamatan</a>
+        <a class="mobile-link" href="#tanya-arah" onclick="closeMenu()">Tanya Arah</a>
+        <a class="mobile-link" href="#tentang-kecamatan" onclick="closeMenu()">Tentang</a>
+        <a class="mobile-link" href="#profil-pembuat" onclick="closeMenu()">Profil</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO / BERANDA -->
+  <main class="hero" id="beranda">
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">Portal Informasi & Layanan</div>
+
+        <h1 class="hero-title">
+          Selamat Datang <br>
+          Website Resmi Kecamatan Sokaraja
+        </h1>
+
+        <p class="hero-subtitle">
+          Informasi terbaru, layanan publik, agenda kegiatan, dan data wilayah Kecamatan Sokaraja.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#layanan">Lihat Layanan</a>
+          <a class="btn btn-ghost" href="#berita">Berita Terbaru</a>
+        </div>
+      </div>
+
+      <div class="hero-widget" aria-label="Statistik kunjungan">
+        <div class="hero-widget-title">Kunjungan</div>
+        <div class="hero-widget-value">34 <span>Hari ini</span></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- STAT -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Sekilas Kecamatan</h2>
+        <p class="section-subtitle">Ringkasan data untuk memudahkan warga mengakses informasi utama.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">18</div>
+          <div class="stat-label">Desa/Kelurahan</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">24</div>
+          <div class="stat-label">Layanan Informasi</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">08</div>
+          <div class="stat-label">Program Unggulan</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">99+</div>
+          <div class="stat-label">Pengumuman & Agenda</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN -->
+  <section class="section" id="layanan">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <h2 class="section-title">Layanan</h2>
+        <p class="section-subtitle section-subtitle-center">
+          Klik salah satu layanan untuk melihat detail persyaratan dan alur singkat.
+        </p>
+      </div>
+
+      <div class="service-grid">
+        <button class="service service-btn" type="button" onclick="showService('surat')">
+          <div class="service-ico">🧾</div>
+          <div>
+            <div class="service-name">Surat Pengantar</div>
+            <div class="service-desc">Administrasi warga.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('rekom')">
+          <div class="service-ico">🏷️</div>
+          <div>
+            <div class="service-name">Rekomendasi</div>
+            <div class="service-desc">Surat rekomendasi kebutuhan tertentu.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('kepend')">
+          <div class="service-ico">👥</div>
+          <div>
+            <div class="service-name">Kependudukan</div>
+            <div class="service-desc">Info layanan adminduk.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('info')">
+          <div class="service-ico">📌</div>
+          <div>
+            <div class="service-name">Informasi Publik</div>
+            <div class="service-desc">Permohonan informasi/dokumen publik.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('pengaduan')">
+          <div class="service-ico">🗣️</div>
+          <div>
+            <div class="service-name">Pengaduan Warga</div>
+            <div class="service-desc">Saran/keluhan layanan & fasilitas.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('agenda')">
+          <div class="service-ico">📅</div>
+          <div>
+            <div class="service-name">Agenda & Pengumuman</div>
+            <div class="service-desc">Info kegiatan & pengumuman resmi.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('umkm')">
+          <div class="service-ico">🛍️</div>
+          <div>
+            <div class="service-name">UMKM & Ekonomi</div>
+            <div class="service-desc">Info pembinaan & pendampingan UMKM.</div>
+          </div>
+        </button>
+
+        <button class="service service-btn" type="button" onclick="showService('bansos')">
+          <div class="service-ico">🤝</div>
+          <div>
+            <div class="service-name">Bansos & Bantuan</div>
+            <div class="service-desc">Info program bantuan sosial.</div>
+          </div>
+        </button>
+      </div>
+
+      <div class="panel service-detail" id="layanan-detail">
+        <div class="service-detail-head">
+          <h3 class="card-title" id="serviceTitle">Detail Layanan</h3>
+          <span class="service-badge" id="serviceBadge">Info</span>
+        </div>
+
+        <p class="muted" id="serviceDesc">Klik salah satu layanan di atas untuk menampilkan detailnya.</p>
+
+        <div class="service-detail-grid">
+          <div class="service-block">
+            <h4>Persyaratan</h4>
+            <ul class="muted" id="serviceReqList"><li>-</li></ul>
+          </div>
+
+          <div class="service-block">
+            <h4>Alur Singkat</h4>
+            <ol class="muted" id="serviceFlow"><li>-</li></ol>
+          </div>
+
+          <div class="service-block">
+            <h4>Catatan</h4>
+            <p class="muted" id="serviceNote">
+              Jam layanan: Senin–Jumat 08.00–15.30 WIB. Persyaratan dapat menyesuaikan kebijakan setempat.
+            </p>
+            <div class="service-actions">
+              <a class="btn btn-ghost" href="#tanya-arah">Tanya Arah</a>
+              <a class="btn btn-primary" href="#tentang-kecamatan">Kontak Kantor</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BERITA -->
+  <section class="section section-alt" id="berita">
+    <div class="container">
+      <div class="section-head section-head-center">
+        <h2 class="section-title">Berita Terbaru</h2>
+        <p class="section-subtitle section-subtitle-center">
+          Klik tombol “Baca” untuk melihat detail berita.
+        </p>
+      </div>
+
+      <div class="news-grid">
+        <article class="panel news-card">
+          <div class="news-meta">15 Desember 2025 • Kegiatan</div>
+          <h3 class="news-title">Kerja Bakti Bersama Warga di Lingkungan Kecamatan</h3>
+          <p class="muted">Kegiatan kebersihan lingkungan dan penguatan gotong royong bersama warga.</p>
+          <div class="news-actions">
+            <button class="btn btn-primary" type="button" onclick="openNews(1)">Baca</button>
+          </div>
+        </article>
+
+        <article class="panel news-card">
+          <div class="news-meta">10 Desember 2025 • Pelayanan</div>
+          <h3 class="news-title">Peningkatan Pelayanan Administrasi: Alur Lebih Cepat & Tertib</h3>
+          <p class="muted">Penyesuaian alur layanan untuk memudahkan warga dan mempercepat proses.</p>
+          <div class="news-actions">
+            <button class="btn btn-primary" type="button" onclick="openNews(2)">Baca</button>
+          </div>
+        </article>
+
+        <article class="panel news-card">
+          <div class="news-meta">02 Desember 2025 • Pengumuman</div>
+          <h3 class="news-title">Pengumuman Jam Pelayanan Menjelang Akhir Tahun</h3>
+          <p class="muted">Informasi jam layanan dan imbauan menyiapkan berkas lebih awal.</p>
+          <div class="news-actions">
+            <button class="btn btn-primary" type="button" onclick="openNews(3)">Baca</button>
+          </div>
+        </article>
+
+        <article class="panel news-card">
+          <div class="news-meta">28 November 2025 • Sosialisasi</div>
+          <h3 class="news-title">Sosialisasi Layanan Publik & Administrasi Kependudukan</h3>
+          <p class="muted">Edukasi persyaratan berkas agar warga lebih mudah saat mengurus layanan.</p>
+          <div class="news-actions">
+            <button class="btn btn-ghost" type="button" onclick="openNews(4)">Baca</button>
+          </div>
+        </article>
+
+        <article class="panel news-card">
+          <div class="news-meta">12 November 2025 • UMKM</div>
+          <h3 class="news-title">Pendampingan UMKM: Pemasaran Digital & Branding Produk</h3>
+          <p class="muted">Pelatihan singkat untuk penguatan UMKM dan promosi produk lokal.</p>
+          <div class="news-actions">
+            <button class="btn btn-ghost" type="button" onclick="openNews(5)">Baca</button>
+          </div>
+        </article>
+
+        <article class="panel news-card">
+          <div class="news-meta">05 November 2025 • Lingkungan</div>
+          <h3 class="news-title">Gerakan Pilah Sampah Rumah Tangga untuk Lingkungan Sehat</h3>
+          <p class="muted">Imbauan pemilahan sampah dan kebiasaan bersih mulai dari rumah.</p>
+          <div class="news-actions">
+            <button class="btn btn-ghost" type="button" onclick="openNews(6)">Baca</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PETA DESA -->
+  <section class="section" id="peta-desa">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Peta Desa Pamijen</h2>
+        <p class="section-subtitle">Lokasi Balai Desa Pamijen, Kecamatan Sokaraja</p>
+      </div>
+
+      <div class="panel map-embed">
+        <iframe
+          id="mapDesa"
+          src="qgis2web_2025_12_16-19_30_19_610032/index.html"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Peta Desa Pamijen"></iframe>
+      </div>
+
+      <div class="map-action">
+        <button class="btn btn-primary" type="button" onclick="openMapFromIframe('mapDesa')">Buka Peta Desa</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PETA KECAMATAN -->
+  <section class="section section-alt" id="peta-kecamatan">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Peta Kecamatan Sokaraja</h2>
+        <p class="section-subtitle">Lokasi Kantor Kecamatan Sokaraja, Kabupaten Banyumas</p>
+      </div>
+
+      <div class="panel map-embed">
+        <iframe
+          id="mapKecamatan"
+          src="https://petakecamatansokarajaulearn.netlify.app/#13/-7.4470/109.3117"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Peta Kecamatan Sokaraja"></iframe>
+      </div>
+
+      <div class="map-action">
+        <button class="btn btn-primary" type="button" onclick="openMapFromIframe('mapKecamatan')">Buka Peta Kecamatan</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TANYA ARAH -->
+  <section class="section" id="tanya-arah">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Tanya Arah</h2>
+        <p class="section-subtitle">Masukkan lokasi awal dan tujuan. Tombol akan membuka Google Maps.</p>
+      </div>
+
+      <form class="panel form" id="form-rute">
+        <div class="form-row">
+          <div class="field">
+            <label for="dari">Dari</label>
+            <input id="dari" type="text" placeholder="Contoh: Rumah / Alamat awal" required>
+          </div>
+          <div class="field">
+            <label for="tujuan">Tujuan</label>
+            <input id="tujuan" type="text" placeholder="Contoh: Kantor Kecamatan Sokaraja" required>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Cari Rute</button>
+          <p class="form-note">* Akan membuka Google Maps di tab baru.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- TENTANG -->
+  <section class="section section-alt" id="tentang-kecamatan">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Tentang Kecamatan Sokaraja</h2>
+        <p class="section-subtitle">Profil wilayah, visi misi, dan informasi kontak.</p>
+      </div>
+
+      <div class="about-grid">
+        <article class="panel">
+          <h3 class="card-title">Profil Singkat</h3>
+          <p class="muted text-justify">
+            Kecamatan Sokaraja merupakan salah satu wilayah di Kabupaten Banyumas yang terus berkomitmen meningkatkan kualitas pelayanan publik, pembangunan wilayah, dan pemberdayaan masyarakat. Upaya tersebut diwujudkan melalui penguatan tata kelola pemerintahan yang transparan dan responsif, peningkatan infrastruktur pendukung kegiatan ekonomi dan sosial, serta kolaborasi aktif dengan masyarakat dan para pemangku kepentingan. Selain itu, Kecamatan Sokaraja mendorong partisipasi aktif masyarakat dalam proses perencanaan dan pelaksanaan pembangunan guna mewujudkan hasil yang berkelanjutan dan merata, serta berfokus pada peningkatan kualitas sumber daya manusia, penguatan nilai sosial budaya, dan penciptaan lingkungan yang aman, tertib, dan kondusif bagi seluruh warga.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3 class="card-title">Visi & Misi</h3>
+          <p class="muted text-justify">
+            <b>Visi:</b> "Pemerintah Kecamatan Sokaraja adalah merupakan penjabaran dari visi Kabupaten Banyumas adalah “Mewujudkan Masyarakat Sejahtera Terpenuhi Pelayanan Dasar Secara Adil dan Transparan Yang Didukung Dengan Aparat Pemerintah Yang Bersih dan Berwibawa".
+          </p>
+
+          <p class="muted text-justify">
+            <b>Misi:</b> Meningkatkan kualitas sistem pelayanan kepada masyarakat, Meningkatkan upaya peningkatan pendapatan daerah, Meningkatkan pemberdayaan lembaga-lembaga yang ada di Desa/ lembaga masyarakat.
+          </p>
+        </article>
+
+        <article class="panel contact-card">
+          <h3 class="card-title">Kontak</h3>
+          <ul class="contact-list">
+            <li><span>📍</span><span>Jln. Jend. Soeprapto No. 375, Sokaraja 53181</span></li>
+            <li><span>☎️</span><span>(0281) 6442114</span></li>
+            <li><span>✉️</span><a href="mailto:sokaraja@banyumaskab.go.id">sokaraja@banyumaskab.go.id</a></li>
+            <li><span>🕒</span><span>Senin–Jumat</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFIL PEMBUAT -->
+  <section class="section" id="profil-pembuat">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Profil Pembuat</h2>
+        <p class="section-subtitle">Tentang pembuat website ini.</p>
+      </div>
+
+      <div class="panel profile-card">
+        <div class="profile-photo">
+          <img src="foto-pembuat.jpeg" alt="Foto Pembuat"
+               onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=&quot;muted&quot; style=&quot;padding:16px;text-align:center&quot;>Foto belum ada</div>';"/>
+        </div>
+
+        <div class="profile-info">
+          <h3 class="profile-name">DEA BELLA SARMILA</h3>
+          <p class="profile-meta"> Kelas : SI24-KIPK </p>
+          <p class="profile-meta"> NIM : 24SA21A254 </p>
+          <p class="profile-meta"> Instansi : Universitas Amikom Purwokerto</p>
+
+          <p class="profile-meta"><b>Web Developer</b></p>
+          <p class="muted text-justify">
+            Website Resmi Kecamatan Sokaraja dibuat sebagai media informasi dan layanan publik untuk masyarakat. Tujuan utama website ini adalah mempermudah warga dalam mengakses informasi terbaru seputar kegiatan kecamatan, pengumuman, layanan administrasi, peta wilayah, serta kontak dan jam pelayanan. Website ini dirancang agar tampil sederhana, rapi, dan mudah digunakan baik di laptop maupun perangkat seluler. Ke depannya, website ini dapat dikembangkan dengan penambahan fitur berita dinamis, formulir pengajuan layanan online, integrasi layanan WhatsApp, serta peta interaktif yang lebih lengkap. Dengan adanya website ini, diharapkan terwujud transparansi informasi, peningkatan kualitas pelayanan publik, komunikasi yang lebih efektif antara pemerintah kecamatan dan masyarakat, serta dukungan terhadap transformasi digital Kecamatan Sokaraja guna memberikan pelayanan yang cepat, tepat, dan akuntabel.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-title">Kecamatan Sokaraja</div>
+        <div class="footer-sub">Website resmi informasi dan layanan publik.</div>
+      </div>
+      <div class="footer-copy">© 2025 Kecamatan Sokaraja. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- MODAL BERITA -->
+  <div class="modal" id="newsModal" role="dialog" aria-modal="true" aria-label="Detail berita">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+          <div class="modal-meta" id="modalMeta"></div>
+        </div>
+        <button class="modal-close" type="button" onclick="closeNews()">Tutup ✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script>
+    function toggleMenu(){
+      const nav = document.getElementById("mobileNav");
+      const btn = document.querySelector(".menu-btn");
+      nav.classList.toggle("show");
+      btn?.setAttribute("aria-expanded", nav.classList.contains("show") ? "true" : "false");
+    }
+    function closeMenu(){
+      document.getElementById("mobileNav").classList.remove("show");
+      document.querySelector(".menu-btn")?.setAttribute("aria-expanded", "false");
+    }
+
+    // BUKA PETA: ambil src dari iframe (jadi pasti "map yang sama")
+    function openMapFromIframe(iframeId, hash){
+      const iframe = document.getElementById(iframeId);
+      if(!iframe) return;
+
+      let src = iframe.getAttribute("src") || "";
+      if(!src){ alert("Link peta belum diisi."); return; }
+
+      // opsional hash zoom
+      if(hash){
+        src = src.split("#")[0] + hash;
+      }
+      window.open(src, "_blank", "noopener");
+    }
+
+    // TANYA ARAH (Google Maps)
+    document.getElementById("form-rute").addEventListener("submit", function(e){
+      e.preventDefault();
+      const dari = document.getElementById("dari").value.trim();
+      const tujuan = document.getElementById("tujuan").value.trim();
+      if(!dari || !tujuan){ alert("Isi dulu kolom Dari dan Tujuan ya."); return; }
+      const url = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(dari)}&destination=${encodeURIComponent(tujuan)}`;
+      window.open(url, "_blank");
+    });
+
+    // DATA LAYANAN
+    const serviceData = {
+      surat: {
+        badge: "Administrasi",
+        title: "🧾 Surat Pengantar",
+        desc: "Surat pengantar untuk kebutuhan administrasi warga (instansi, sekolah, keperluan domisili, dll.).",
+        req: ["Fotokopi KTP", "Fotokopi KK", "Surat pengantar RT/RW (jika diminta)", "Berkas pendukung sesuai keperluan"],
+        flow: ["Datang ke loket pelayanan", "Petugas memeriksa kelengkapan", "Proses pembuatan surat", "Tanda tangan & stempel", "Surat diserahkan ke pemohon"]
+      },
+      rekom: {
+        badge: "Rekomendasi",
+        title: "🏷️ Rekomendasi",
+        desc: "Surat rekomendasi/pengantar dari kecamatan untuk kebutuhan tertentu sesuai prosedur.",
+        req: ["Surat permohonan", "Identitas pemohon (KTP/KK)", "Dokumen pendukung sesuai kebutuhan"],
+        flow: ["Ajukan permohonan", "Verifikasi dokumen", "Disposisi/validasi", "Penerbitan surat", "Pengambilan hasil"]
+      },
+      kepend: {
+        badge: "Adminduk",
+        title: "👥 Kependudukan",
+        desc: "Informasi layanan administrasi kependudukan (domisili, pindah, penyesuaian data, dll.).",
+        req: ["KTP", "KK", "Dokumen pendukung (akta/surat pindah/dll.)", "Form sesuai layanan"],
+        flow: ["Konsultasi jenis layanan", "Cek kelengkapan", "Validasi data", "Proses sesuai prosedur", "Selesai/diarahkan tahap lanjut"]
+      },
+      info: {
+        badge: "Transparansi",
+        title: "📌 Informasi Publik",
+        desc: "Permohonan informasi publik sesuai prosedur (PPID) untuk warga/instansi.",
+        req: ["Identitas pemohon", "Rincian informasi yang diminta", "Tujuan penggunaan", "Kontak pemohon"],
+        flow: ["Ajukan permohonan", "Registrasi permintaan", "Penelusuran dokumen", "Pemberian jawaban/dokumen", "Selesai/arah lanjutan bila perlu"]
+      },
+      pengaduan: {
+        badge: "Aspirasi",
+        title: "🗣️ Pengaduan Warga",
+        desc: "Sarana pengaduan, masukan, dan saran terkait layanan atau fasilitas umum.",
+        req: ["Nama & kontak", "Lokasi kejadian", "Uraian pengaduan", "Bukti foto (opsional)"],
+        flow: ["Sampaikan pengaduan", "Dicatat & diverifikasi", "Diteruskan ke pihak terkait", "Tindak lanjut", "Konfirmasi hasil (jika memungkinkan)"]
+      },
+      agenda: {
+        badge: "Informasi",
+        title: "📅 Agenda & Pengumuman",
+        desc: "Informasi agenda kegiatan kecamatan dan pengumuman resmi untuk masyarakat.",
+        req: ["Tidak ada persyaratan khusus", "Cukup akses informasi yang tersedia"],
+        flow: ["Buka bagian pengumuman/berita", "Pilih agenda", "Catat tanggal/jam/lokasi", "Ikuti arahan kegiatan"]
+      },
+      umkm: {
+        badge: "Ekonomi",
+        title: "🛍️ UMKM & Ekonomi",
+        desc: "Informasi pembinaan UMKM, pelatihan, dan program dukungan ekonomi lokal.",
+        req: ["Identitas pelaku usaha", "Deskripsi usaha", "Dokumen usaha (jika ada)"],
+        flow: ["Konsultasi program", "Pendaftaran/pengajuan", "Verifikasi data", "Pendampingan/pelatihan", "Monitoring/lanjutan"]
+      },
+      bansos: {
+        badge: "Sosial",
+        title: "🤝 Bansos & Bantuan",
+        desc: "Informasi program bantuan sosial dan persyaratan sesuai ketentuan.",
+        req: ["KTP & KK", "Dokumen pendukung sesuai program", "Keterangan domisili (jika perlu)"],
+        flow: ["Cek program yang aktif", "Lengkapi syarat", "Verifikasi data", "Pendataan/penetapan", "Informasi penyaluran"]
+      }
+    };
+
+    function showService(key){
+      const d = serviceData[key];
+      document.getElementById("serviceTitle").textContent = d.title;
+      document.getElementById("serviceBadge").textContent = d.badge;
+      document.getElementById("serviceDesc").textContent = d.desc;
+      document.getElementById("serviceReqList").innerHTML = d.req.map(x => `<li>${x}</li>`).join("");
+      document.getElementById("serviceFlow").innerHTML = d.flow.map(x => `<li>${x}</li>`).join("");
+      document.getElementById("layanan-detail").scrollIntoView({behavior:"smooth", block:"start"});
+    }
+
+    // ====== BERITA (PANJANG, TERLIHAT "BENERAN") ======
+    const newsData = {
+      1: {
+        title: "Kerja Bakti Bersama Warga di Lingkungan Kecamatan Sokaraja",
+        meta: "15 Desember 2025 • Kegiatan",
+        body: `
+          <p class="muted text-justify">
+            Kecamatan Sokaraja menggelar kegiatan kerja bakti bersama warga pada Minggu pagi sebagai upaya memperkuat budaya gotong royong,
+            sekaligus menjaga kebersihan lingkungan di sejumlah titik fasilitas umum. Kegiatan ini melibatkan perangkat kecamatan,
+            perwakilan RT/RW, karang taruna, serta warga setempat.
+          </p>
+
+          <p class="muted text-justify">
+            Fokus kerja bakti difokuskan pada pembersihan saluran drainase, area bahu jalan, serta ruang publik yang sering menjadi pusat aktivitas masyarakat.
+            Selain itu, petugas juga memberikan edukasi singkat tentang pemilahan sampah rumah tangga agar pengelolaan sampah lebih efektif dan lingkungan
+            tetap sehat.
+          </p>
+
+          <h4 class="card-title">Lokasi & Fokus Pekerjaan</h4>
+          <ul class="muted">
+            <li>Pembersihan saluran air yang tersumbat di beberapa ruas jalan lingkungan.</li>
+            <li>Pengangkutan sampah dan ranting di area fasilitas umum.</li>
+            <li>Penataan area hijau serta penertiban tumpukan sampah liar.</li>
+          </ul>
+
+          <h4 class="card-title">Pesan Kecamatan</h4>
+          <p class="muted text-justify">
+            Kegiatan seperti ini diharapkan menjadi rutinitas bersama di tingkat lingkungan. Warga diimbau untuk tetap menjaga kebersihan,
+            tidak membuang sampah ke sungai/saluran air, dan berpartisipasi aktif jika ada kerja bakti terjadwal.
+          </p>
+
+          <blockquote class="quote">
+            “Kebersihan adalah tanggung jawab bersama. Dengan gotong royong, lingkungan jadi lebih nyaman dan sehat,”
+            <span>— Koordinator kegiatan lingkungan</span>
+          </blockquote>
+
+          <p class="muted text-justify">
+            Ke depan, kecamatan juga merencanakan agenda kerja bakti tematik, seperti penanaman pohon dan kampanye pengurangan plastik sekali pakai.
+            Masyarakat dapat memantau jadwal kegiatan melalui pengumuman resmi dan kanal informasi kecamatan.
+          </p>
+        `
+      },
+
+      2: {
+        title: "Peningkatan Pelayanan Administrasi: Alur Lebih Cepat & Tertib",
+        meta: "10 Desember 2025 • Pelayanan",
+        body: `
+          <p class="muted text-justify">
+            Dalam rangka meningkatkan kualitas layanan publik, Kecamatan Sokaraja melakukan penyesuaian alur pelayanan administrasi.
+            Langkah ini bertujuan agar proses lebih cepat, tertib, dan meminimalkan warga bolak-balik akibat kekurangan berkas.
+          </p>
+
+          <p class="muted text-justify">
+            Sistem pengecekan awal diterapkan di loket untuk memastikan kelengkapan dokumen sebelum diproses.
+            Selain itu, informasi persyaratan ditampilkan lebih jelas agar warga dapat menyiapkan dokumen dari rumah dengan lebih tepat.
+          </p>
+
+          <h4 class="card-title">Perubahan yang Diterapkan</h4>
+          <ul class="muted">
+            <li><b>Pengecekan awal dokumen</b> sebelum berkas masuk proses pelayanan.</li>
+            <li><b>Penataan alur antrian</b> agar lebih rapi dan terarah.</li>
+            <li><b>Informasi persyaratan</b> diperjelas (papan informasi/lembar panduan).</li>
+          </ul>
+
+          <h4 class="card-title">Imbauan untuk Warga</h4>
+          <ol class="muted">
+            <li>Siapkan fotokopi KTP/KK sesuai jenis layanan yang dibutuhkan.</li>
+            <li>Datang pada jam layanan pagi untuk menghindari antrean panjang.</li>
+            <li>Pastikan dokumen pendukung (akta/surat keterangan) sudah lengkap.</li>
+          </ol>
+
+          <p class="muted text-justify">
+            Warga yang membutuhkan informasi layanan dapat menghubungi kontak resmi kecamatan atau datang langsung untuk konsultasi singkat
+            agar proses administrasi berjalan lebih efektif.
+          </p>
+        `
+      },
+
+      3: {
+        title: "Pengumuman Jam Pelayanan Menjelang Akhir Tahun",
+        meta: "02 Desember 2025 • Pengumuman",
+        body: `
+          <p class="muted text-justify">
+            Menjelang akhir tahun, jam pelayanan di Kecamatan Sokaraja dapat menyesuaikan mengikuti agenda kedinasan dan hari libur nasional.
+            Masyarakat diimbau untuk mengurus keperluan administrasi lebih awal agar tidak tertunda.
+          </p>
+
+          <h4 class="card-title">Informasi Umum</h4>
+          <ul class="muted">
+            <li>Layanan buka: <b>Senin–Jumat</b></li>
+            <li>Jam layanan: <b>08.00–15.30 WIB</b></li>
+            <li>Disarankan datang: <b>pagi hari</b> untuk antrean lebih nyaman</li>
+          </ul>
+
+          <h4 class="card-title">Saran Agar Cepat Dilayani</h4>
+          <ol class="muted">
+            <li>Cek kelengkapan berkas sebelum berangkat.</li>
+            <li>Siapkan salinan/fotokopi jika dibutuhkan.</li>
+            <li>Konfirmasi layanan tertentu melalui kontak resmi.</li>
+          </ol>
+
+          <p class="muted text-justify">
+            Untuk update jadwal atau perubahan jam layanan, masyarakat disarankan memantau pengumuman resmi di bagian Berita/Agenda serta
+            menghubungi kontak kantor kecamatan.
+          </p>
+        `
+      },
+
+      4: {
+        title: "Sosialisasi Layanan Publik & Administrasi Kependudukan",
+        meta: "28 November 2025 • Sosialisasi",
+        body: `
+          <p class="muted text-justify">
+            Kecamatan Sokaraja mengadakan sosialisasi layanan publik dan administrasi kependudukan untuk membantu warga memahami
+            persyaratan berkas, alur pelayanan, serta tips agar proses lebih cepat dan minim revisi.
+          </p>
+
+          <p class="muted text-justify">
+            Sosialisasi mencakup penjelasan jenis layanan, contoh dokumen yang benar, serta simulasi pengecekan kelengkapan.
+            Kegiatan ini bertujuan mengurangi kesalahan berkas dan mempercepat proses di loket pelayanan.
+          </p>
+
+          <h4 class="card-title">Materi Sosialisasi</h4>
+          <ul class="muted">
+            <li>Daftar layanan dan jam operasional.</li>
+            <li>Contoh berkas lengkap (KTP, KK, akta, surat keterangan).</li>
+            <li>Kesalahan umum yang sering terjadi saat pengajuan layanan.</li>
+            <li>Alur konsultasi dan pengecekan awal dokumen.</li>
+          </ul>
+
+          <blockquote class="quote">
+            “Warga yang menyiapkan dokumen dengan benar dari rumah akan lebih cepat dilayani dan tidak perlu bolak-balik,”
+            <span>— Petugas pelayanan</span>
+          </blockquote>
+
+          <p class="muted text-justify">
+            Kegiatan ini akan dilakukan secara berkala melalui koordinasi dengan perangkat desa/kelurahan dan perwakilan RT/RW
+            agar informasi layanan dapat tersampaikan merata ke seluruh warga.
+          </p>
+        `
+      },
+
+      5: {
+        title: "Pendampingan UMKM: Pemasaran Digital & Branding Produk",
+        meta: "12 November 2025 • UMKM",
+        body: `
+          <p class="muted text-justify">
+            Sebagai dukungan bagi pelaku usaha lokal, Kecamatan Sokaraja menyelenggarakan pendampingan UMKM yang berfokus pada
+            pemasaran digital dan penguatan branding produk. Kegiatan ini ditujukan untuk meningkatkan daya saing UMKM
+            serta memperluas jangkauan pasar.
+          </p>
+
+          <h4 class="card-title">Topik Pelatihan</h4>
+          <ul class="muted">
+            <li>Dasar branding: nama produk, identitas visual, dan konsistensi desain.</li>
+            <li>Konten media sosial: ide konten, jadwal posting, dan caption yang menarik.</li>
+            <li>Foto produk dengan HP: pencahayaan, angle, dan latar sederhana.</li>
+            <li>Strategi promosi: promo bundling, testimoni pelanggan, dan storytelling.</li>
+          </ul>
+
+          <p class="muted text-justify">
+            Pelaku UMKM juga diberikan contoh template sederhana untuk membuat katalog digital serta tips memanfaatkan marketplace
+            dan layanan pesan-antar agar penjualan lebih stabil.
+          </p>
+
+          <p class="muted text-justify">
+            Kecamatan mendorong UMKM untuk mengikuti pendampingan lanjutan agar hasil pelatihan bisa dipraktikkan dan dievaluasi secara berkala.
+          </p>
+        `
+      },
+
+      6: {
+        title: "Gerakan Pilah Sampah Rumah Tangga untuk Lingkungan Sehat",
+        meta: "05 November 2025 • Lingkungan",
+        body: `
+          <p class="muted text-justify">
+            Gerakan pilah sampah rumah tangga kembali ditekankan sebagai langkah sederhana namun berdampak besar untuk menjaga lingkungan.
+            Warga diimbau memisahkan sampah organik dan anorganik sejak dari rumah agar pengelolaan sampah lebih efektif.
+          </p>
+
+          <h4 class="card-title">Langkah Praktis di Rumah</h4>
+          <ol class="muted">
+            <li>Siapkan dua wadah: organik dan anorganik.</li>
+            <li>Kurangi plastik sekali pakai dengan tas belanja ulang pakai.</li>
+            <li>Manfaatkan sampah organik untuk kompos (jika memungkinkan).</li>
+            <li>Kumpulkan botol/plastik bersih untuk didaur ulang.</li>
+          </ol>
+
+          <p class="muted text-justify">
+            Pemilahan sampah membantu mengurangi volume sampah campuran dan menekan pencemaran lingkungan. Kecamatan juga mendorong
+            adanya titik kumpul sampah terpilah yang dikelola bersama warga melalui koordinasi RT/RW.
+          </p>
+
+          <blockquote class="quote">
+            “Mulai dari rumah, mulai dari yang sederhana. Pemilahan sampah adalah kebiasaan baik untuk generasi berikutnya,”
+            <span>— Relawan lingkungan</span>
+          </blockquote>
+        `
+      }
+    };
+
+    function openNews(id){
+      const m = document.getElementById("newsModal");
+      const d = newsData[id];
+      document.getElementById("modalTitle").textContent = d.title;
+      document.getElementById("modalMeta").textContent = d.meta;
+      document.getElementById("modalBody").innerHTML = d.body;
+      m.classList.add("show");
+      document.body.style.overflow = "hidden";
+    }
+    function closeNews(){
+      document.getElementById("newsModal").classList.remove("show");
+      document.body.style.overflow = "";
+    }
+    document.getElementById("newsModal").addEventListener("click", function(e){
+      if(e.target === this) closeNews();
+    });
+    document.addEventListener("keydown", function(e){
+      if(e.key === "Escape") closeNews();
+    });
+  </script>
+
+</body>
+</html>
